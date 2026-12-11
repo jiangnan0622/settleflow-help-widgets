@@ -1,0 +1,10 @@
+{
+  "name": "settleflow-help-widgets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SettleFlow 帮助中心交互组件",
+  "stackblitz": {
+    "compileTrigger": "save",
+    "template": "html"
+  }
+}
